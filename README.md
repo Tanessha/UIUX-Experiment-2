@@ -38,7 +38,6 @@ Aligned dashboard sections, structured spacing, and smooth card layouts guide us
 By applying these principles, the FlowSync application provides an organized, visually appealing, and user-friendly task management platform.
 
 ## Logo Design:
-
 The FlowSync logo was designed in Canva using:
 
 * A minimalist flow-arrow and checkmark symbol
@@ -53,11 +52,9 @@ The logo represents a smart and efficient productivity management brand. Its sim
 * Splash screens
 * Dashboard branding
 * Marketing materials
-
 The logo maintains strong visual clarity and brand consistency across both mobile and web platforms.
 
 ## UI Elements and Design Patterns Used:
-
 * Navigation bars
 * Sidebar menus
 * Task cards
@@ -71,7 +68,6 @@ The logo maintains strong visual clarity and brand consistency across both mobil
 * Responsive grid layouts
 
 ## Interaction Behaviors and Usability Principles:
-
 * Hover effects for buttons and cards
 * Smooth page transitions and animations
 * Responsive layouts for different screen sizes
@@ -88,12 +84,9 @@ The logo maintains strong visual clarity and brand consistency across both mobil
 <img width="1900" height="970" alt="image" src="https://github.com/user-attachments/assets/cd8e6428-7e43-4ad8-bc03-e20c4c63135b" />
 <img width="1919" height="972" alt="image" src="https://github.com/user-attachments/assets/dd5b5db3-ed9b-4c08-8c0c-dcd8d959b76e" />
 
-
 ## Logo:
-
 ### FlowSync
 <img width="2000" height="2000" alt="FlowSync" src="https://github.com/user-attachments/assets/e321a42c-fc86-49fc-9b74-fcff30d2c0f9" />
 
 ## Result:
-
 The basic mobile and web layout design for the “FlowSync” productivity and task management application was successfully created by applying Gestalt principles, UI elements, interaction behaviors, usability principles, and branding guidelines.
